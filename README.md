@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=1000&color=CBA6F7&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+%5BBernhard%5D+%F0%9F%91%8B;3rd+Semester+CS+Student+%40+TU+Wien" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=1000&color=CBA6F7&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Bernhard+%F0%9F%91%8B;CS+Student+at+TU+Wien" alt="Typing SVG" />
 
   <p align="center">
     I like: bulding modular software compeltly from scratch, tinkering with microcontrollers, and briding medical engineering with computer science.
